@@ -3,7 +3,7 @@
 [http://idi.fundacionctic.org/parrot Try Parrot online!!!]
 
 == What is Parrot? ==
-**P**arrot is **A** **R**IF and **R**DF **O**ntologies documentation **T**ool. It provides users (both business users and developers) with useful reference documentation about rulesets and ontologies expressed in standard languages, such as OWL and RIF. 
+'''P'''arrot is '''A''' '''R'''IF and '''R'''DF '''O'''ntologies documentation '''T'''ool. It provides users (both business users and developers) with useful reference documentation about rulesets and ontologies expressed in standard languages, such as OWL and RIF. 
 
 == Documentation ==
 
