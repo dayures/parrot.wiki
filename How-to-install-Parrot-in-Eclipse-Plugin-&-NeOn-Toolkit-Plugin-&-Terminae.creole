@@ -1,0 +1,30 @@
+== Eclipse Plugin & NeOn Toolkit Plugin ==
+The Parrot plugin for Eclipes plugin has been tested in [[Eclipse 3.5 (Galileo)|http://www.eclipse.org/galileo/]] and [[Eclipse 3.6 (Helios)|http://www.eclipse.org/helios/]]
+
+The Parrot plugin for Neon Toolkit has been tested in [[Neon Toolkit 2.5|http://neon-toolkit.org/wiki/Download/2.5]]
+# Select "Help > Install New Software". The install dialog will appear.\\
+{{images/Install-eclipse-1.png|center}}
+# Click "Add" and type in the name and update site for the plugin, as in the following figure. The update site URL for Parrot is http://ontorule-project.eu/resources/parrot/eclipse/ \\
+{{images/Install-eclipse-2.png|center}}
+# Click the checkbox next to the update site you just added (in this example, it's called "Parrot for Eclipse". If you want to install in Neon Toolkit, select "Parrot for Neon Toolkit"). Click "Next".\\
+{{images/Install-eclipse-3.png|center}}
+# The following dialog box will appear. Click "Next".\\
+{{images/Install-eclipse-4.png|center}}
+# Click the radio button next to "I accept the terms of the license agreement". Click "Finish".
+# A dialog about "Warning: You are installing software that contains unsigned content. The authenticity or validity of this software cannot be established. Do you want to continue with the installation?". Click "OK"
+# After Eclipse goes through the process of updating itself (which may take a few moments), you will see the following dialog. Click "Yes" and wait for Eclipse to restart the workbench. Congratulations, now your Parrot plug-in is installed!\\
+{{images/Install-eclipse-5.png|center}}
+
+== Terminae ==
+The Parrot plugin for Terminae has been tested in [[Terminae 1.0.0.201106301346|http://www-lipn.univ-paris13.fr/~szulman/TerminaeWorkbench/]]
+
+# Download the last versions of {{{es.ctic.parrot.eclipse.core}}} and {{{es.ctic.parrot.neontoolkit.ui}}} from http://ontorule-project.eu/resources/parrot/eclipse/plugins/
+# Copy the {{{.jar}}} files into the {{{plugins}}} folder of Terminae.
+# Open the text file {{{TerminaeNeon/configuration/config.ini}}}. Add in {{{osgi.bundles}}} section the bundles:
+## es.ctic.parrot.eclipse.core 
+## es.ctic.parrot.neontoolkit.ui
+
+An example of {{{osgi.bundles}}} section in {{{config.ini}}} file is:
+{{{
+osgi.bundles=[...previous bundles ...],org.semanticweb.owl,es.ctic.parrot.eclipse.core,es.ctic.parrot.neontoolkit.ui
+}}}
