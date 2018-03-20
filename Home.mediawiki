@@ -1,0 +1,88 @@
+== Try Parrot online!!! ==
+
+[http://idi.fundacionctic.org/parrot Try Parrot online!!!]
+
+== What is Parrot? ==
+**P**arrot is **A** **R**IF and **R**DF **O**ntologies documentation **T**ool. It provides users (both business users and developers) with useful reference documentation about rulesets and ontologies expressed in standard languages, such as OWL and RIF. 
+
+== Documentation ==
+
+* [How_to_use_Parrot How to use Parrot]
+* [How_to_install_Parrot How to install Parrot as Eclipse plugin]
+* [How_to_build_Parrot How to build Parrot]
+
+=== Articles/Papers written ===
+
+* [http://www.inderscience.com/info/inarticle.php?artid=50016 Journal Article: Current practices and perspectives for metadata on web ontologies and rules (Carlos Tejo-Alonso, Diego Berrueta, Luis Polo and Sergio Fernández). International Journal of Metadata, Semantics and Ontologies (IJMSO)]
+
+* [http://www.springerlink.com/content/t3777727338n4233/ Article: Metadata for Web Ontologies and Rules: Current Practices and Perspectives (Carlos Tejo-Alonso, Diego Berrueta, Luis Polo and Sergio Fernández). Metadata and Semantic Research.]
+
+== References ==
+* [http://www.lingvoj.org/ Lingvoj Ontology (by Bernard Vatant)]
+* [http://datos.bcn.cl/portal/ontologias/ Ontologías de la Biblioteca del Congreso Nacional de Chile (bcn.cl)]
+* [http://www.reddit.com/r/semanticweb/comments/l1z6b/parrot_rif_and_owl_documentation_service/ Parrot: RIF and OWL documentation service (reddit.com)]
+* [http://answers.semanticweb.com/questions/1087/generating-documentation-from-rdfs-andor-owl-vocabularies Generating documentation from RDFS and/or OWL vocabularies (semanticweb.com)]
+* References in W3C mail lists: [http://lists.w3.org/Archives/Public/public-rww/2011Sep/0030.html 1], [http://lists.w3.org/Archives/Public/public-lod/2011Sep/0101.html 2], [http://lists.w3.org/Archives/Public/public-vocabs/2011Oct/0180.html 3], [http://lists.w3.org/Archives/Public/semantic-web/2012Feb/0166.html 4]
+* [http://delicious.com/url/da1bb432e5e3cf8036aae28f6a3ec7f4 Link saved in del.icio.us (delicious.com)]
+* [https://gforge.inria.fr/docman/view.php/2935/7547/DataLiftD2.1-v2.0-2011-12-28.pdf DataLift D2.1 - Méthodes et indicateurs pour la sélection d’ontologies fiables et utilisables]
+* [http://www.wikier.org/blog/easily-document-your-vocabularies-ontologies-with-parrot Easily document your vocabularies/ontologies with Parrot (wikier.org)]
+* [http://wiki.dublincore.org/index.php/Schema.org_Alignment/Telecon_20111212_Report Schema.org Alignment/Telecon 2011-12-12 Report (Schema.org Alignment Task Group from Dublin Core]
+* [http://www.cerl.org/web/en/resources/cerl_thesaurus/linkeddata CERL Thesaurus Vocabulary]
+* [http://tw.rpi.edu/web/project/SeSF/WorkingGroup/OntologyDocumentation Review of Parrot by SeSF Working Group - Ontology Documentation]
+* [http://code.google.com/p/public-contracts-ontology/ Public Contracts Ontology, developed by the Czech OpenData initiative]
+* [http://www.developpez.net/forums/d1209708/webmasters-developpement-web/web-semantique/manipuler-ontologie/#post6628574 Recommendation of use Parrot in French]
+* [http://www.slideshare.net/francisco.cifuentes/curso-ontologas-modelando-en-er-y-rdf-schema/39 Curso ontologías - Modelando en E-R y RDF Schema, by Francisco Cifuentes Silva (Biblioteca del Congreso Nacional de Chile)]
+* [http://www.w3.org/2011/prov/wiki/Generating_HTML_documentation_of_OWL Provenance Working Group W3C]
+* [http://stackoverflow.com/a/9391756 RDF/XML to XHTML/HTML5 for Semantic web, by Irene Celino]
+* [http://vocab.ctic.es Vocabularies/ontologies hosted in Fundación CTIC]
+* [https://code.google.com/p/wsmls/ WSML Ontologies] (by [http://www.envision-project.org/  Envision, Envision, Co-optimisation of overlay applications and underlying networks, an FP7 European project]
+* [http://semedia.dibet.univpm.it/heo HEO: Human Emotion Ontology] (by [http://semedia.dibet.univpm.it/ Semedia, research group on Semantic Web and Multimedia at Università Politecnica delle Marche, Ancona, Italy].)
+*[http://render-project.eu/resources/kdo/ KDO – Knowledge Diversity Ontology] (by [http://render-project.eu/ RENDER - Reflecting Knowledge Diversity, an FP7 European Project])
+* [http://ontologystore.org/scuole/v1.html Italian Schools Ontology / Ontologia delle Scuole Italiane] and [http://www.ontologystore.org/gracc/v1.html Accommodation ontology / Ontologia strutture ricettive] ; ontologies used in RDF datasets published at [http://linkedopendata.it/ Linked Open Data Italy]
+*[http://spitfire-project.eu/incontextsensing/ontology.php SPITFIRE Ontology] (by [http://spitfire-project.eu SPITFIRE - Semantic Service Provisioning for the Internet of Things using Future Internet Research by Experimentation, an FP7 European Project])
+*[http://giv-mss.uni-muenster.de/theories/mss_pattern_doc.htm  Meaningful Spatial Statistics (Institute for Geoinformatics at the University of Münster)]
+*[http://kaiko.getalp.org/about-dbnary/lemon/dbnary-doc/index.html dbnary ontology (GETALP-LIG – Université Joseph Fourier Grenoble)]
+*[http://purl.org/biolang/vocabulario  Vocabulario de genes y trastornos lingüísticos (Proyecto Biolingüística: evolución, desarrollo y fósiles del lenguaje (FFI2010-14955). Universidad de Oviedo. David Hernández Suárez, Guillermo José Lorenzo, Antonio Benítez Burraco)]
+RDF Index ontology
+*[http://rdfindex-doc.herokuapp.com/ RDF Index ontology "Quality Management in Service-based Systems and Cloud Applications" (RELATE-ITN FP7 Project) - Author: Jose María Alvarez Rodríguez, Marie Curie Postdoctoral Research at SEERC]
+*[http://www.zaragoza.es/contenidos/contratos/OntologiaCONTSEM.pdf  ONTOLOGIA CONTSEM, Optimización de la contratación pública mediante la utilización de técnicas semánticas. J.F. Muñoz, F.J. Serón, G. Esteban, M.A. Bernal (Universidad de Zaragoza)]
+*[http://purl.org/emergel/core EMERGEL core ontology] (by [http://disaster-fp7.eu DISASTER, Data Interoperability Solution At STakeholders Emergency Reaction, an FP7 European Project])
+
+=== Parrot instances ===
+* [http://ifs.tuwien.ac.at/dp/vocabulary/control-policy Information & Software Engineering Group, Institute of Software Technology and Interactive Systems, Vienna University of Technology]
+
+
+=== References in articles/Papers ===
+* [http://labs.mondeca.com/dataset/lov/Recommendations_Vocabulary_Design.pdf Article: Metadata Recommendations For Linked Open Data Vocabularies (Pierre-Yves Vandenbussche, Bernard Vatant)]
+* [http://www.springerlink.com/content/k9243730r0v513h6/ Paper: Assembling Rule Mashups in the Semantic Web (Guillermo González-Moriyón, Luis Polo, Diego Berrueta, Carlos Tejo-Alonso and Miguel Iglesias)]
+*[http://www.springerlink.com/index/74U134470L274621.pdf  The Live OWL Documentation Environment: A Tool for the Automatic Generation of Ontology Documentation (Silvio Peroni, David Shotton, Fabio Vitali)]
+*[http://amsdottorato.cib.unibo.it/4766/  PhD dissertation: Semantic Publishing: issues, solutions and new trends in scholarly publishing within the Semantic Web era (Silvio Peroni)]
+*[http://www.springerlink.com/index/3P3033178165G501.pdf Latest Developments to LODE (Silvio Peroni, David Shotton, Fabio Vitali)]
+*[http://palindrom.es/phd/wp-content/uploads/2010/07/lode_demo_isemantics2012_cr.pdf i-Semantics 2012 Posters & Demonstrations Track: Making ontology documentation with LODE (Silvio Peroni, David Shotton, Fabio Vitali) - International Journal on Semantic Web and Information Systems (IJSWIS) - Volume 9, Issue 1]
+*[http://speroni.web.cs.unibo.it/publications/peroni-2013-tools-automatic-generation.pdf  Tools for the automatic generation of ontology documentation: a task-based evaluation Silvio Peroni (Department of Computer Science and Engineering, University of Bologna, Bologna, Italy), David Shotton (Department of Zoology, University of Oxford, Oxford, UK) and Fabio Vitali (Department of Computer Science and Engineering, University of Bologna, Bologna, Italy). ]
+*[http://dl.acm.org/citation.cfm?id=2343266  Computing with competencies: Modelling organizational capacities (Elena García-Barriocanal, Miguel-Angel Sicilia, and Salvador Sánchez-Alonso). 2012. Expert Syst. Appl. 39, 16 (November 2012), 12310-12318. DOI=10.1016/j.eswa.2012.02.194]
+*[http://www.seco.tkk.fi/publications/submitted/hyvonen-et-al-ldf-2014.pdf 
+Linked Data Finland: A 7-star Model and Platform for Publishing and Re-using Linked Datasets. Eero Hyvonen, Jouni Tuominen, Miika Alonen, and Eetu Mäkelä, Semantic Computing Research Group (SeCo) Aalto University, Dept. of Media Technology.]
+* [http://www.serenoa-fp7.eu/wp-content/uploads/2013/02/SERENOA_D2.3.2.pdf  Deliverable D2.3.2 - CARFO & CARFO Population (R2)] (by [http://www.serenoa-fp7.eu SERENOA, Multi-Dimensional Context-Aware Adaptation of Service Front-Ends, an FP7 European Project]) 
+
+=== Video ===
+* [http://www.youtube.com/watch?v=uN2XQA6TVRc Video: Parrot, an RIF and OWL documentation service]
+
+== License ==
+All modules are licensed under [http://www.eclipse.org/legal/epl-v10.html Eclipse Public License - v 1.0], a business-friendly OSS license.
+
+== About ==
+
+Parrot has been developed by [http://www.fundacionctic.org Fundación CTIC], partially funded by the [http://ontorule-project.eu/ FP7 ONTORULE Project].
+
+== Team ==
+* Carlos Tejo Alonso
+* Diego Berrueta
+* Sergio Fernández
+* Luis Polo
+
+
+== Contact ==
+For more information, contact us :
+* [https://bitbucket.org/carlos_tejo Carlos Tejo]
+* [https://bitbucket.org/luis_polo Luis Polo]
