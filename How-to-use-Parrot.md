@@ -5,7 +5,7 @@ Using the web browser UI of Parrot, you can choose between 4 options to document
 * by file upload. Select the OWL/RIF files using the dialog. Remember that you can add more than one file using the button "add another file".
 * by previous report. Type the URI where the previous report is located.
 
-{{images/Web-screenshot.png}}
+![](https://github.com/dayures/parrot/wiki/images/Web-screenshot.png)
 
 You can try it in http://ontorule-project.eu/parrot
 
@@ -15,16 +15,16 @@ All the details about how to use Parrot as a web service are described in [the R
 # Eclipse Plugin
 To use Parrot to document OWL and RIF documents in Eclipse, you just need to select the documents to be documented, right-click and select "Generate documentation".
 
-{{images/Eclipse-screenshot.png}}
+![](https://github.com/dayures/parrot/wiki/images/Eclipse-screenshot.png)
 
 # NeOn Toolkit / Terminae Plugin
 To use Parrot to document OWL and RIF documents in Neon Toolkit and Terminae, you just need to select the ontologies to be documented, right-click and select "Generate documentation".
 
-{{images/Neon-screenshot.png}}
+![](https://github.com/dayures/parrot/wiki/images/Neon-screenshot.png)
 
 Remind that its necessary to be in the perspective "Neon Toolkit Conceptual Level (OWL)" to use Parrot.
 
-{{images/Terminae-screenshot.png}}
+![](https://github.com/dayures/parrot/wiki/images/Terminae-screenshot.png)
 
 # Command Line Interface
 `usage: java -jar parrot.jar [-b <arg>] [-h] [-i <file>] [-l <arg>] [-o <arg>] [-p <arg>] [-s <arg>] [-t <arg>]`
@@ -51,7 +51,7 @@ Example of usage:
 
 `java -jar parrot.jar -i http://ontorule-project.eu/resources/m24dem/CAx_M24_ontology.owl -i http://ontorule-project.eu/resources/m24dem/CAx_M24_rules_parrot.rifps -o documentation-generated.html -s http://idi.fundacionctic.org/semantica/parrot/style.css -b http://ontorule-project.eu/parrot/`
 
-{{images/Cli-screenshot.png|center}}
+![](https://github.com/dayures/parrot/wiki/images/Cli-screenshot.png)
 
 # Advance users
 
