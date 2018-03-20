@@ -7,7 +7,7 @@
 
 == Documentation ==
 
-* [How_to_use_Parrot How to use Parrot]
+* [[How to use Parrot|How to use Parrot]]
 * [How_to_install_Parrot How to install Parrot as Eclipse plugin]
 * [How_to_build_Parrot How to build Parrot]
 
