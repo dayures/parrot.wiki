@@ -8,7 +8,7 @@
 == Documentation ==
 
 * [[How to use Parrot|How to use Parrot]]
-* [How_to_install_Parrot How to install Parrot as Eclipse plugin]
+* [[How-to-install-Parrot-in-Eclipse-Plugin-&-NeOn-Toolkit-Plugin-&-Terminae|How to install Parrot as Eclipse plugin]]
 * [How_to_build_Parrot How to build Parrot]
 
 === Articles/Papers written ===
