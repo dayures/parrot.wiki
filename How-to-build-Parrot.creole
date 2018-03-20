@@ -1,0 +1,121 @@
+If you'd like to build Parrot by yourself, probably you'll need some help.
+
+= Environment =
+
+Parrot is a [[JavaEE|http://download.oracle.com/javaee/]] application, we use [[Maven 2|http://maven.apache.org/]] as development tool, and the source code is hosted on a [[Mercurial|http://mercurial.selenic.com/]] repository. Therefore you'd need to satisfy these requirements before start.
+
+= Dependencies =
+
+Major part of dependencies are available on public maven mirrors; but some not.
+
+== RIFle ==
+To use RIFLe with maven, you may add the following snippet to your {{{pom.xml}}}:
+{{{
+#!xml
+
+<repositories>
+    <repository>
+        <id>fundacionctic.org</id>
+        <name>fundacionctic.org maven public repository</name>
+        <url>http://repository.fundacionctic.org/content/groups/public/</url>
+    </repository>
+</repositories>
+}}}
+
+or add the repository in your {{{settings.xml}}} file in the {{{.m2}}} folder
+
+{{{
+#!xml
+<profiles>
+  <profile>
+    <id>repositorio-ctic</id>
+    <repositories>		
+      <repository>
+        <id>repositorio-ctic</id>
+        <name>CTIC public</name>
+        <url>http://repository.fundacionctic.org/content/groups/public/</url>
+      </repository>
+    </repositories>
+  </profile>
+</profiles>
+
+<activeProfiles>
+  <activeProfile>repositorio-ctic</activeProfile>
+</activeProfiles>
+}}}
+
+= Build =
+{{{
+ $ hg clone https://bitbucket.org/fundacionctic/parrot parrot
+ $ cd parrot
+ $ mvn install
+}}}
+= Running =
+
+== Embedded ==
+
+You can run Parrot on an embedded server by doing:
+{{{
+ $ cd parrot-web
+ $ mvn jetty:run
+}}}
+And then access http://localhost:8080/parrot
+
+== Generate a war ==
+
+After generate all the dependencies (include parrot-core), do:
+{{{
+ $ cd parrot-web
+ $ mvn package
+}}}
+
+== Deploy ==
+
+You can deploy the generated WAR, located at {{{parrot-web/target/parrot.war}}}, on your favorite servlet container, for instance [[Tomcat|http://tomcat.apache.org/]].
+
+=== Google App Engine ===
+You can deploy Parrot in Google App Engine.
+
+# Prerrequisite. [[Google App Engine SDK for Java|http://code.google.com/appengine/downloads.html]] MUST be installed.
+# Set the property {{{gae.home}}} in {{{parrot-web/pom.xml}}}. An example could be \\ {{{<gae:home>/home/user/development/appengine-java-sdk-1.5.4</gae.home>}}}
+# Change the version number in {{{parrot-web/src/main/webapp/WEB-INF/appengine-web.xml}}} (remind that only integer values (1, 2, 3, 4...) are allowed )
+# To upload Parrot to the Google App Engine, execute in a console:\\ {{{mvn gae:deploy}}}
+
+
+Other information
+* Remind: log MUST be sent to the standard output, not to a file.
+* [[Other goals available for maven-gae-plugin|http://www.kindleit.net/maven_gae_plugin/maven-gae-plugin/plugin-info.html]]
+
+
+== Command Line ==
+
+You can also use Parrot from the command line by doing:
+{{{
+ $ cd parrot-cli
+ $ maven package -Dmaven.test.skip=true
+ $ mvn exec:java -Dexec.args="-i http://ontorule-project.eu/resources/steel-30.owl"
+}}}
+
+If you'd like to save the report directly to a file, you should use something like:
+{{{
+ $ mvn exec:java -Dexec.args="-i http://ontorule-project.eu/resources/steel-30.owl -o steel.html"
+}}}
+
+Or if you'd need it, you can also use a local file as input:
+{{{
+ $ mvn exec:java -Dexec.args="-i file:///path/to/ontology.owl"
+}}}
+
+Alternatively, if you don't want to use maven for running the CLI, you can directly invoke the JAR:
+{{{
+ $ java -jar target/parrot-jar-with-dependencies.jar -i http://ontorule-project.eu/resources/steel-30.owl -o steel.html
+}}}
+
+For getting more help, use:
+{{{
+ $ java -jar target/parrot-jar-with-dependencies.jar -h
+}}}
+
+== Eclipse ==
+
+@@TODO@@
