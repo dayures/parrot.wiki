@@ -73,7 +73,7 @@ All modules are licensed under [http://www.eclipse.org/legal/epl-v10.html Eclips
 
 == About ==
 
-Parrot has been developed by [http://www.fundacionctic.org Fundación CTIC], partially funded by the [http://ontorule-project.eu/ FP7 ONTORULE Project].
+Parrot was mainly developed by [http://www.fundacionctic.org Fundación CTIC], partially funded by the [http://ontorule-project.eu/ FP7 ONTORULE Project].
 
 == Team ==
 * Carlos Tejo Alonso
@@ -84,5 +84,5 @@ Parrot has been developed by [http://www.fundacionctic.org Fundación CTIC], par
 
 == Contact ==
 For more information, contact us :
-* [https://bitbucket.org/carlos_tejo Carlos Tejo]
+* [https://github.com/dayures Carlos Tejo]
 * [https://bitbucket.org/luis_polo Luis Polo]
