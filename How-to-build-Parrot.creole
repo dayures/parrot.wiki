@@ -11,8 +11,6 @@ Major part of dependencies are available on public maven mirrors; but some not.
 == RIFle ==
 To use RIFLe with maven, you may add the following snippet to your {{{pom.xml}}}:
 {{{
-#!xml
-
 <repositories>
     <repository>
         <id>fundacionctic.org</id>
@@ -25,7 +23,6 @@ To use RIFLe with maven, you may add the following snippet to your {{{pom.xml}}}
 or add the repository in your {{{settings.xml}}} file in the {{{.m2}}} folder
 
 {{{
-#!xml
 <profiles>
   <profile>
     <id>repositorio-ctic</id>
