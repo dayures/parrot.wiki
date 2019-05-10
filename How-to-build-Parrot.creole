@@ -2,7 +2,7 @@ If you'd like to build Parrot by yourself, probably you'll need some help.
 
 = Environment =
 
-Parrot is a [[JavaEE|http://download.oracle.com/javaee/]] application, we use [[Maven 2|http://maven.apache.org/]] as development tool, and the source code is hosted on a [[Mercurial|http://mercurial.selenic.com/]] repository. Therefore you'd need to satisfy these requirements before start.
+Parrot is a [[JavaEE|http://download.oracle.com/javaee/]] application, we use [[Maven 2|http://maven.apache.org/]] as development tool, and the source code is hosted on a Git repository. Therefore you'd need to satisfy these requirements before start.
 
 = Dependencies =
 
