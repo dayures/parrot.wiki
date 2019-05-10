@@ -43,7 +43,7 @@ or add the repository in your {{{settings.xml}}} file in the {{{.m2}}} folder
 
 = Build =
 {{{
- $ hg clone https://bitbucket.org/fundacionctic/parrot parrot
+ $ git clone https://github.com/dayures/parrot parrot
  $ cd parrot
  $ mvn install
 }}}
