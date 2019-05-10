@@ -1,6 +1,6 @@
 == Try Parrot online!!! ==
 
-[http://idi.fundacionctic.org/parrot Try Parrot online!!!]
+[https://labs.mondeca.com/parrot Try Parrot online!!!]
 
 == What is Parrot? ==
 '''P'''arrot is '''A''' '''R'''IF and '''R'''DF '''O'''ntologies documentation '''T'''ool. It provides users (both business users and developers) with useful reference documentation about rulesets and ontologies expressed in standard languages, such as OWL and RIF. 
@@ -9,7 +9,7 @@
 
 * [[How to use Parrot|How to use Parrot]]
 * [[How-to-install-Parrot-in-Eclipse-Plugin-&-NeOn-Toolkit-Plugin-&-Terminae|How to install Parrot as Eclipse plugin]]
-* [How_to_build_Parrot How to build Parrot]
+* [[How-to-build-Parrot|How to build Parrot]]
 
 === Articles/Papers written ===
 
